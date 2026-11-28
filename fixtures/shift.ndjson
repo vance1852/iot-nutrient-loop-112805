@@ -1,0 +1,19 @@
+{"cursor": 1, "event": "request", "values": ["A", "F1", 12]}
+{"cursor": 2, "event": "dose", "values": ["tank", "F1", 1.5]}
+{"cursor": 3, "event": "position", "values": ["valve", "A"]}
+{"cursor": 4, "event": "meter", "values": ["A", 2, 10]}
+{"cursor": 5, "event": "ack", "values": ["tank", "F2"]}
+{"cursor": 6, "event": "ack", "values": ["valve", "drain"]}
+{"cursor": 7, "event": "offline", "values": ["meter", 2]}
+{"cursor": 8, "event": "request", "values": ["B", "F2", 10]}
+{"cursor": 9, "event": "request", "values": ["C", "F2", 6]}
+{"cursor": 10, "event": "dose", "values": ["tank", "F2", 3.4]}
+{"cursor": 11, "event": "position", "values": ["valve", "B"]}
+{"cursor": 12, "event": "online", "values": ["meter", 3]}
+{"cursor": 13, "event": "meter", "values": ["drain", 2, 13]}
+{"cursor": 14, "event": "meter", "values": ["B", 3, 6, 1.5]}
+{"cursor": 15, "event": "receipt", "values": ["B", 6]}
+{"cursor": 16, "event": "meter", "values": ["drain", 3, 9]}
+{"cursor": 17, "event": "meter", "values": ["B", 3, 9, 1.45]}
+{"cursor": 18, "event": "receipt", "values": ["C", 6]}
+{"cursor": 19, "event": "bench_recheck", "values": ["B", "drain_needed"]}
